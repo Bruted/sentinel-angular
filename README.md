@@ -1,4 +1,4 @@
-# @redeyed/sentinel-angular
+# @redeyed_/sentinel-angular
 
 An Angular component for the **Redeyed Sentinel** CAPTCHA. Drop a privacy-first,
 bot-resistant human check into any Angular app with a single tag.
@@ -9,7 +9,7 @@ key at **<https://redeyed.com/developers>**.
 ## Install
 
 ```bash
-npm install @redeyed/sentinel-angular
+npm install @redeyed_/sentinel-angular
 # @angular/core >=16, @angular/common >=16 and rxjs >=7 are peer dependencies
 ```
 
@@ -17,7 +17,7 @@ npm install @redeyed/sentinel-angular
 
 ```ts
 import { Component } from '@angular/core';
-import { SentinelCaptchaComponent } from '@redeyed/sentinel-angular';
+import { SentinelCaptchaComponent } from '@redeyed_/sentinel-angular';
 
 @Component({
   selector: 'app-signup',
@@ -47,7 +47,7 @@ export class SignupComponent {
 
 ```ts
 import { NgModule } from '@angular/core';
-import { SentinelCaptchaModule } from '@redeyed/sentinel-angular';
+import { SentinelCaptchaModule } from '@redeyed_/sentinel-angular';
 
 @NgModule({
   imports: [SentinelCaptchaModule],

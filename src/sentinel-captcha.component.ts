@@ -24,7 +24,7 @@ interface SentinelSolvedDetail {
  * `<redeyed-sentinel-captcha>` renders a Redeyed Sentinel CAPTCHA widget.
  *
  * Usage (standalone):
- *   import { SentinelCaptchaComponent } from '@redeyed/sentinel-angular';
+ *   import { SentinelCaptchaComponent } from '@redeyed_/sentinel-angular';
  *
  *   @Component({
  *     standalone: true,

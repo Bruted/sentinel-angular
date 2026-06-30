@@ -4,7 +4,7 @@ import { SentinelCaptchaComponent } from './sentinel-captcha.component';
 /**
  * NgModule wrapper for consumers that are not yet using standalone components.
  *
- *   import { SentinelCaptchaModule } from '@redeyed/sentinel-angular';
+ *   import { SentinelCaptchaModule } from '@redeyed_/sentinel-angular';
  *
  *   @NgModule({ imports: [SentinelCaptchaModule] })
  *   export class AppModule {}

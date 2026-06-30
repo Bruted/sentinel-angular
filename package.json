@@ -1,5 +1,5 @@
 {
-  "name": "@redeyed/sentinel-angular",
+  "name": "@redeyed_/sentinel-angular",
   "version": "1.0.0",
   "description": "Angular component for the Redeyed Sentinel CAPTCHA widget.",
   "license": "MIT",
@@ -7,7 +7,7 @@
   "homepage": "https://redeyed.com/developers",
   "repository": {
     "type": "git",
-    "url": "https://github.com/redeyed/sentinel-angular.git"
+    "url": "https://github.com/bruted/sentinel-angular.git"
   },
   "bugs": {
     "url": "https://redeyed.com/developers"

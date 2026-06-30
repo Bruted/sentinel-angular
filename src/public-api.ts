@@ -1,5 +1,5 @@
 /**
- * Public API surface of @redeyed/sentinel-angular.
+ * Public API surface of @redeyed_/sentinel-angular.
  */
 export { SentinelCaptchaComponent } from './sentinel-captcha.component';
 export { SentinelCaptchaModule } from './sentinel-captcha.module';
