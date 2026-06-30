@@ -1,0 +1,62 @@
+{
+  "name": "@redeyed/sentinel-angular",
+  "version": "1.0.0",
+  "description": "Angular component for the Redeyed Sentinel CAPTCHA widget.",
+  "license": "MIT",
+  "author": "Redeyed Corporation <dev@redeyed.com>",
+  "homepage": "https://redeyed.com/developers",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/redeyed/sentinel-angular.git"
+  },
+  "bugs": {
+    "url": "https://redeyed.com/developers"
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "ng-packagr -p ng-package.json",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "@angular/core": ">=16.0.0",
+    "@angular/common": ">=16.0.0",
+    "rxjs": ">=7.0.0"
+  },
+  "devDependencies": {
+    "@angular/common": "^17.0.0",
+    "@angular/core": "^17.0.0",
+    "ng-packagr": "^17.0.0",
+    "rxjs": "^7.8.0",
+    "tslib": "^2.6.0",
+    "typescript": "^5.4.0",
+    "zone.js": "^0.14.0"
+  },
+  "dependencies": {
+    "tslib": "^2.6.0"
+  },
+  "keywords": [
+    "redeyed",
+    "sentinel",
+    "captcha",
+    "angular",
+    "bot-protection",
+    "security",
+    "human-verification",
+    "component"
+  ],
+  "sideEffects": false
+}
