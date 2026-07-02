@@ -36,12 +36,14 @@ interface SentinelSolvedDetail {
  * The widget runs entirely in the browser. When the human check passes it
  * dispatches a bubbling `sentinel:solved` DOM event whose `detail.token` is a
  * single-use verification token. Forward that token to YOUR server and verify
- * it with the Sentinel API (never expose your API key to the client):
+ * it with the Sentinel API (never expose your Secret Key to the client):
  *
- *   POST {baseUrl}/api/v1/verify
- *   Header: X-Api-Key: <your secret api key>
- *   Body:   { "site_key": "<site key>", "token": "<token>" }
- *   Success when `data.success === true` (or `success === true`).
+ *   POST {baseUrl}/sentinel/siteverify
+ *   Body:   { "secret": "<SECRET KEY>", "response": "<token>" }  (optional "remoteip")
+ *   Success when `success === true` (response also carries `outcome`, `score`).
+ *
+ * Both keys come from the Redeyed Lab → Sentinel → Sites; the Secret Key is
+ * shown once and stays server-side.
  */
 @Component({
   selector: 'redeyed-sentinel-captcha',
