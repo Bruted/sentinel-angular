@@ -68,6 +68,13 @@ export class SentinelCaptchaComponent
   /** Optional colour scheme (maps to `data-scheme`). */
   @Input() scheme?: string;
 
+  /**
+   * Optional challenge difficulty: "easy" | "medium" | "hard" | "max" or 1-6
+   * (maps to `data-difficulty`). Only raises difficulty above the adaptive
+   * baseline — a risky visitor is always challenged hard regardless.
+   */
+  @Input() difficulty?: string | number;
+
   /** Override the Sentinel host. Defaults to https://redeyed.com. */
   @Input() baseUrl: string = DEFAULT_BASE_URL;
 
@@ -123,7 +130,8 @@ export class SentinelCaptchaComponent
       changes['siteKey'] ||
       changes['widget'] ||
       changes['theme'] ||
-      changes['scheme']
+      changes['scheme'] ||
+      changes['difficulty']
     ) {
       this.renderWidget();
     }
@@ -160,6 +168,9 @@ export class SentinelCaptchaComponent
     if (this.widget) this.renderer.setAttribute(el, 'data-widget', this.widget);
     if (this.theme) this.renderer.setAttribute(el, 'data-theme', this.theme);
     if (this.scheme) this.renderer.setAttribute(el, 'data-scheme', this.scheme);
+    if (this.difficulty != null && this.difficulty !== '') {
+      this.renderer.setAttribute(el, 'data-difficulty', String(this.difficulty));
+    }
 
     // The `sentinel:solved` event bubbles, so listening on the host is enough,
     // but we attach to the widget element for tighter scoping.

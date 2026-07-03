@@ -63,6 +63,7 @@ export class AppModule {}
 | `widget`   | `string` | no       | Widget variant (`data-widget`).                     |
 | `theme`    | `string` | no       | Theme, e.g. `light` / `dark` (`data-theme`).        |
 | `scheme`   | `string` | no       | Colour scheme (`data-scheme`).                      |
+| `difficulty` | `string \| number` | no | Challenge strength: `easy`/`medium`/`hard`/`max` or `1`-`6` (`data-difficulty`). |
 | `baseUrl`  | `string` | no       | Sentinel host. Defaults to `https://redeyed.com`.   |
 
 If `siteKey` is missing, the component renders nothing and logs a
