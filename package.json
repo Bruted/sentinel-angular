@@ -32,18 +32,18 @@
     "prepublishOnly": "npm run build"
   },
   "peerDependencies": {
-    "@angular/core": ">=16.0.0",
-    "@angular/common": ">=16.0.0",
+    "@angular/core": ">=20.3.26 <23",
+    "@angular/common": ">=20.3.26 <23",
     "rxjs": ">=7.0.0"
   },
   "devDependencies": {
-    "@angular/common": "^17.0.0",
-    "@angular/core": "^17.0.0",
-    "ng-packagr": "^17.0.0",
+    "@angular/common": "^22.1.0",
+    "@angular/core": "^22.1.0",
+    "ng-packagr": "^22.1.0",
     "rxjs": "^7.8.0",
     "tslib": "^2.6.0",
-    "typescript": "^5.4.0",
-    "zone.js": "^0.14.0"
+    "typescript": "~6.0.3",
+    "zone.js": "^0.16.2"
   },
   "dependencies": {
     "tslib": "^2.6.0"
@@ -58,5 +58,8 @@
     "human-verification",
     "component"
   ],
+  "overrides": {
+    "brace-expansion": "5.0.8"
+  },
   "sideEffects": false
 }
