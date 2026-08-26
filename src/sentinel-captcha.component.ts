@@ -68,6 +68,9 @@ export class SentinelCaptchaComponent
   /** Optional colour scheme (maps to `data-scheme`). */
   @Input() scheme?: string;
 
+  /** Optional widget width, e.g. "full" | "100%" | "340px" (maps to `data-width`). */
+  @Input() width?: string;
+
   /**
    * Optional challenge difficulty: "easy" | "medium" | "hard" | "max" or 1-6
    * (maps to `data-difficulty`). Only raises difficulty above the adaptive
@@ -131,6 +134,7 @@ export class SentinelCaptchaComponent
       changes['widget'] ||
       changes['theme'] ||
       changes['scheme'] ||
+      changes['width'] ||
       changes['difficulty']
     ) {
       this.renderWidget();
@@ -168,6 +172,7 @@ export class SentinelCaptchaComponent
     if (this.widget) this.renderer.setAttribute(el, 'data-widget', this.widget);
     if (this.theme) this.renderer.setAttribute(el, 'data-theme', this.theme);
     if (this.scheme) this.renderer.setAttribute(el, 'data-scheme', this.scheme);
+    if (this.width) this.renderer.setAttribute(el, 'data-width', this.width);
     if (this.difficulty != null && this.difficulty !== '') {
       this.renderer.setAttribute(el, 'data-difficulty', String(this.difficulty));
     }

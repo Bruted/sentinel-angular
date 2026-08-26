@@ -62,7 +62,8 @@ export class AppModule {}
 | `siteKey`  | `string` | **yes**  | Public site key from redeyed.com/developers.        |
 | `widget`   | `string` | no       | Widget variant (`data-widget`).                     |
 | `theme`    | `string` | no       | Theme, e.g. `light` / `dark` (`data-theme`).        |
-| `scheme`   | `string` | no       | Colour scheme (`data-scheme`).                      |
+| `scheme`   | `string` | no       | Colour scheme (`data-scheme`). Includes premium `midnight` / `aurora`. |
+| `width`    | `string` | no       | Widget width, e.g. `full` / `100%` / `340px` (`data-width`). |
 | `difficulty` | `string \| number` | no | Challenge strength: `easy`/`medium`/`hard`/`max` or `1`-`6` (`data-difficulty`). |
 | `baseUrl`  | `string` | no       | Sentinel host. Defaults to `https://redeyed.com`.   |
 
@@ -119,6 +120,10 @@ Source ships under `src/`. To produce the `dist/` package with
 npm install
 npm run build   # ng-packagr -p ng-package.json
 ```
+
+## Changelog
+
+- **1.0.1** — Add `width` input (`data-width`) and `midnight` / `aurora` schemes.
 
 ## License
 
