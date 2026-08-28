@@ -1,6 +1,6 @@
 {
   "name": "@redeyed_/sentinel-angular",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Angular component for the Redeyed Sentinel CAPTCHA widget.",
   "license": "MIT",
   "author": "Redeyed Corporation <dev@redeyed.com>",

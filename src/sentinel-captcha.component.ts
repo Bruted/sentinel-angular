@@ -78,6 +78,13 @@ export class SentinelCaptchaComponent
    */
   @Input() difficulty?: string | number;
 
+  /**
+   * Optional number of verification steps, 1-7 (maps to `data-widget-steps`).
+   * Paid plans only. A floor, like difficulty: it can raise the count above
+   * the adaptive baseline, never lower it.
+   */
+  @Input() widgetSteps?: number;
+
   /** Override the Sentinel host. Defaults to https://redeyed.com. */
   @Input() baseUrl: string = DEFAULT_BASE_URL;
 
@@ -135,7 +142,8 @@ export class SentinelCaptchaComponent
       changes['theme'] ||
       changes['scheme'] ||
       changes['width'] ||
-      changes['difficulty']
+      changes['difficulty'] ||
+      changes['widgetSteps']
     ) {
       this.renderWidget();
     }
@@ -175,6 +183,9 @@ export class SentinelCaptchaComponent
     if (this.width) this.renderer.setAttribute(el, 'data-width', this.width);
     if (this.difficulty != null && this.difficulty !== '') {
       this.renderer.setAttribute(el, 'data-difficulty', String(this.difficulty));
+    }
+    if (this.widgetSteps != null) {
+      this.renderer.setAttribute(el, 'data-widget-steps', String(this.widgetSteps));
     }
 
     // The `sentinel:solved` event bubbles, so listening on the host is enough,
